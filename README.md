@@ -2,6 +2,7 @@
 
 <p align="center">
 <a href="https://atikurnsu.github.io/ghorer-math-cricket/"><img src="assets/btn-play.svg" height="44" alt="Play the cricket game"></a>
+<a href="https://unilens.pythonanywhere.com"><img src="assets/btn-unilens.svg" height="44" alt="Try UniLens"></a>
 <a href="https://www.linkedin.com/in/md-atikur-rahman-shafi-0b7aaa256/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
 <a href="mailto:atikurshafi@northsouth.edu"><img src="assets/btn-email.svg" height="44" alt="Email atikurshafi@northsouth.edu"></a>
 </p>
@@ -9,6 +10,16 @@
 I study computer science at North South University in Dhaka. I build web apps and work on explainable machine learning. I was Secretary of the NSU ACM Student Chapter, where I helped run workshops, a university hackathon and four project showcases.
 
 **I am looking for a software engineering internship.** Write to me at [atikurshafi@northsouth.edu](mailto:atikurshafi@northsouth.edu).
+
+## UniLens
+
+<a href="https://unilens.pythonanywhere.com"><img src="assets/unilens.webp" width="100%" alt="Clips from the UniLens animation: a student in a wheelchair faces stairs, picks the support they need, and sees which universities have verified it"></a>
+
+Our final-year capstone project at North South University. UniLens helps students with disabilities in Bangladesh see what support each university offers, how sure that information is, and how to ask for it.
+
+**[Open the live site](https://unilens.pythonanywhere.com)** · [Watch the 3-minute film](https://github.com/atikurNSU/atikurNSU/blob/main/assets/unilens-film.mp4)
+
+Python, Django, SQLite, JavaScript
 
 ## Ghorer Math Cricket
 
@@ -67,4 +78,4 @@ All of these need only Node.js to run, and keep their data in SQLite.
 
 **Used in the projects above**
 
-<img src="assets/skills/javascript.svg" alt="JavaScript"> <img src="assets/skills/python.svg" alt="Python"> <img src="assets/skills/react.svg" alt="React"> <img src="assets/skills/nodejs.svg" alt="Node.js"> <img src="assets/skills/express.svg" alt="Express"> <img src="assets/skills/mongodb.svg" alt="MongoDB"> <img src="assets/skills/sqlite.svg" alt="SQLite"> <img src="assets/skills/threejs.svg" alt="Three.js"> <img src="assets/skills/scikit-learn.svg" alt="scikit-learn">
+<img src="assets/skills/javascript.svg" alt="JavaScript"> <img src="assets/skills/python.svg" alt="Python"> <img src="assets/skills/django.svg" alt="Django"> <img src="assets/skills/react.svg" alt="React"> <img src="assets/skills/nodejs.svg" alt="Node.js"> <img src="assets/skills/express.svg" alt="Express"> <img src="assets/skills/mongodb.svg" alt="MongoDB"> <img src="assets/skills/sqlite.svg" alt="SQLite"> <img src="assets/skills/threejs.svg" alt="Three.js"> <img src="assets/skills/scikit-learn.svg" alt="scikit-learn">
