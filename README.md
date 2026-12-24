@@ -1,54 +1,70 @@
-<img src="assets/banner.svg" width="100%" alt="Md. Atikur Rahman Shafi, computer science student at North South University, Dhaka">
+<img src="assets/banner.svg" width="100%" alt="Md. Atikur Rahman Shafi on the big screen of a floodlit cricket stadium">
 
-I build web apps and work on explainable machine learning. I was Secretary of the NSU ACM Student Chapter, where I helped run workshops, a university hackathon and four project showcases.
+<p align="center">
+<a href="https://atikurnsu.github.io/ghorer-math-cricket/"><img src="assets/btn-play.svg" height="44" alt="Play the cricket game"></a>
+<a href="https://www.linkedin.com/in/md-atikur-rahman-shafi-0b7aaa256/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="mailto:atikurshafi@northsouth.edu"><img src="assets/btn-email.svg" height="44" alt="Email atikurshafi@northsouth.edu"></a>
+</p>
 
-**I am looking for a software engineering internship.** Reach me on [LinkedIn](https://www.linkedin.com/in/md-atikur-rahman-shafi-0b7aaa256/) or at [atikurshafi@northsouth.edu](mailto:atikurshafi@northsouth.edu).
+I study computer science at North South University in Dhaka. I build web apps and work on explainable machine learning. I was Secretary of the NSU ACM Student Chapter, where I helped run workshops, a university hackathon and four project showcases.
 
-## Featured work
+**I am looking for a software engineering internship.** Write to me at [atikurshafi@northsouth.edu](mailto:atikurshafi@northsouth.edu).
+
+## Ghorer Math Cricket
+
+<a href="https://atikurnsu.github.io/ghorer-math-cricket/"><img src="assets/cricket.webp" width="100%" alt="Gameplay: the batter hits a six in a floodlit stadium and the big screen shows the Bangla word for six"></a>
+
+A 3D cricket game in Bangla that runs in the browser. Stand in front of a webcam and swing a real stick to bat, or play with touch, mouse or keyboard.
+
+**[Play it now](https://atikurnsu.github.io/ghorer-math-cricket/)** · [See the code](https://github.com/atikurNSU/ghorer-math-cricket)
+
+JavaScript, Three.js, MediaPipe
+
+## Financial audit risk scoring
+
+<a href="https://github.com/atikurNSU/financial-audit-risk-scoring"><img src="assets/risk-scoring.svg" width="100%" alt="Bar chart of the share of sessions that were attacks in each score band: Low 0.5%, Medium 13.2%, High 83%, Critical 100%, on synthetic test data"></a>
+
+Research on spotting risky activity in financial audit logs. Each user session gets a score from 0 to 100, with the reasons in plain English.
+
+**[Read the paper](https://github.com/atikurNSU/financial-audit-risk-scoring/blob/main/paper/Risk_Scoring_Paper_FINAL_IEEE.pdf)** (I am a co-author) · [See the code](https://github.com/atikurNSU/financial-audit-risk-scoring)
+
+Python, scikit-learn, SHAP, Streamlit
+
+## Web apps
 
 <table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/atikurNSU/financial-audit-risk-scoring"><img src="assets/risk-scoring.webp" alt="Bar chart: the share of truly malicious sessions rises from 0.5% in the Low band to 100% in the Critical band"></a>
-<h3><a href="https://github.com/atikurNSU/financial-audit-risk-scoring">Financial audit risk scoring</a></h3>
-Gives each user session a risk score from 0 to 100 and explains why. I am a co-author of <a href="https://github.com/atikurNSU/financial-audit-risk-scoring/blob/main/paper/Risk_Scoring_Paper_FINAL_IEEE.pdf">the paper</a>.
-<br><br><sub>Python · scikit-learn · SHAP · Streamlit</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/atikurNSU/ghorer-math-cricket"><img src="assets/cricket.webp" alt="Batting view in a 3D stadium with a Bangla scoreboard and field map"></a>
-<h3><a href="https://github.com/atikurNSU/ghorer-math-cricket">Ghorer Math Cricket</a></h3>
-A 3D cricket game in Bangla. Stand in front of a webcam and swing a real stick to bat.
-<br><br><sub>JavaScript · Three.js · MediaPipe</sub>
-</td>
-</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/atikurNSU/online-exam-proctoring-system"><img src="assets/proctoring.webp" alt="A quiz page with a timer and two multiple-choice questions"></a>
 <h3><a href="https://github.com/atikurNSU/online-exam-proctoring-system">Online Exam Proctoring System</a></h3>
 Online quizzes that check the student's face, and stop if someone else sits down or the student switches tabs.
-<br><br><sub>React · Express · MongoDB · face-api.js</sub>
+<br><br><sub>React, Express, MongoDB, face-api.js</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/atikurNSU/ClassSync"><img src="assets/classsync.webp" alt="A class schedule table with courses, instructors, rooms and timeslots"></a>
 <h3><a href="https://github.com/atikurNSU/ClassSync">ClassSync</a></h3>
 A university timetable that will not double-book a teacher or a room.
-<br><br><sub>React · Express · MongoDB · Tailwind CSS</sub>
+<br><br><sub>React, Express, MongoDB, Tailwind CSS</sub>
 </td>
 </tr>
 </table>
 
-## Smaller demos
+## Ten small demos
+
+<img src="assets/demos.svg" width="100%" alt="Moving strip of screens from the ten demo apps">
 
 All of these need only Node.js to run, and keep their data in SQLite.
 
-| | |
-| --- | --- |
-| **University** | [Advising](https://github.com/atikurNSU/university-advising) · [Student records](https://github.com/atikurNSU/student-management) · [CV review](https://github.com/atikurNSU/cv-review-system) |
-| **Travel** | [Ride booking](https://github.com/atikurNSU/uber-clone) · [Air tickets](https://github.com/atikurNSU/air-ticket-management) · [Bangladesh trips](https://github.com/atikurNSU/travel-app) |
-| **Everyday** | [Restaurant](https://github.com/atikurNSU/restaurant-management) · [Rentals](https://github.com/atikurNSU/rental-marketplace) · [Women's safety](https://github.com/atikurNSU/women-safety-app) · [Mood log](https://github.com/atikurNSU/mental-health-app) |
+- **University:** [Advising](https://github.com/atikurNSU/university-advising) · [Student records](https://github.com/atikurNSU/student-management) · [CV review](https://github.com/atikurNSU/cv-review-system)
+- **Travel:** [Ride booking](https://github.com/atikurNSU/uber-clone) · [Air tickets](https://github.com/atikurNSU/air-ticket-management) · [Bangladesh trips](https://github.com/atikurNSU/travel-app)
+- **Everyday:** [Restaurant](https://github.com/atikurNSU/restaurant-management) · [Rentals](https://github.com/atikurNSU/rental-marketplace) · [Women's safety](https://github.com/atikurNSU/women-safety-app) · [Mood log](https://github.com/atikurNSU/mental-health-app)
 
 ## Skills
 
-**Languages and databases:** Java, C, MySQL, Oracle SQL<br>
-**Used in the projects above:** JavaScript, Python, React, Node.js, Express, MongoDB, SQLite<br>
-**Speaks:** Bangla and English
+**Languages and databases**
+
+<img src="assets/skills/java.svg" alt="Java"> <img src="assets/skills/c.svg" alt="C"> <img src="assets/skills/mysql.svg" alt="MySQL"> <img src="assets/skills/oracle-sql.svg" alt="Oracle SQL">
+
+**Used in the projects above**
+
+<img src="assets/skills/javascript.svg" alt="JavaScript"> <img src="assets/skills/python.svg" alt="Python"> <img src="assets/skills/react.svg" alt="React"> <img src="assets/skills/nodejs.svg" alt="Node.js"> <img src="assets/skills/express.svg" alt="Express"> <img src="assets/skills/mongodb.svg" alt="MongoDB"> <img src="assets/skills/sqlite.svg" alt="SQLite"> <img src="assets/skills/threejs.svg" alt="Three.js"> <img src="assets/skills/scikit-learn.svg" alt="scikit-learn">
