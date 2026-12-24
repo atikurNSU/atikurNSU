@@ -62,6 +62,7 @@ Online quizzes that check the student's face, and stop if someone else sits down
 <a href="https://github.com/atikurNSU/ClassSync"><img src="assets/classsync.webp" alt="A class schedule table with courses, instructors, rooms and timeslots"></a>
 <h3><a href="https://github.com/atikurNSU/ClassSync">ClassSync</a></h3>
 A university timetable that will not double-book a teacher or a room.
+<br><br><b><a href="https://classsync-beta.vercel.app">Live demo</a></b> · <a href="https://github.com/atikurNSU/ClassSync">See the code</a>
 <br><br><sub>React, Express, MongoDB, Tailwind CSS</sub>
 </td>
 </tr>
