@@ -2,7 +2,7 @@
 
 I build web apps and work on explainable machine learning. I was Secretary of the NSU ACM Student Chapter, where I helped run workshops, a university hackathon and four project showcases.
 
-**I am looking for a software engineering internship.** Write to me at [atikurshafi@northsouth.edu](mailto:atikurshafi@northsouth.edu).
+**I am looking for a software engineering internship.** Reach me on [LinkedIn](https://www.linkedin.com/in/md-atikur-rahman-shafi-0b7aaa256/) or at [atikurshafi@northsouth.edu](mailto:atikurshafi@northsouth.edu).
 
 ## Featured work
 
