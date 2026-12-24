@@ -17,7 +17,7 @@ I study computer science at North South University in Dhaka. I build web apps an
 
 Our final-year capstone project at North South University. UniLens helps students with disabilities in Bangladesh see what support each university offers, how sure that information is, and how to ask for it.
 
-**[Open the live site](https://unilens.pythonanywhere.com)** · [Watch the 3-minute film](https://github.com/atikurNSU/atikurNSU/blob/main/assets/unilens-film.mp4)
+**[Open the live site](https://unilens.pythonanywhere.com)** · [Download the 3-minute film](https://github.com/atikurNSU/atikurNSU/raw/main/assets/unilens-film.mp4) (MP4, 10 MB)
 
 Python, Django, SQLite, JavaScript
 
