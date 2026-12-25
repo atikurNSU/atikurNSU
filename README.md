@@ -1,7 +1,7 @@
 <img src="assets/banner.svg" width="100%" alt="Md. Atikur Rahman Shafi on the big screen of a floodlit cricket stadium">
 
 <p align="center">
-<a href="https://atikurnsu.github.io"><img src="assets/btn-website.svg" height="44" alt="Visit my website"></a>
+<a href="https://atikur-shafi.vercel.app"><img src="assets/btn-website.svg" height="44" alt="Visit my website"></a>
 <a href="https://atikurnsu.github.io/ghorer-math-cricket/"><img src="assets/btn-play.svg" height="44" alt="Play the cricket game"></a>
 <a href="https://unilens.pythonanywhere.com"><img src="assets/btn-unilens.svg" height="44" alt="Try UniLens"></a>
 <a href="https://www.linkedin.com/in/md-atikur-rahman-shafi-0b7aaa256/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
@@ -14,9 +14,9 @@ I study computer science at North South University in Dhaka. I build web apps an
 
 ## My website
 
-<a href="https://atikurnsu.github.io"><img src="assets/website.webp" width="100%" alt="The opening screen of my portfolio website, in black and gold with code typing itself in the background"></a>
+<a href="https://atikur-shafi.vercel.app"><img src="assets/website.webp" width="100%" alt="The opening screen of my portfolio website, in black and gold with code typing itself in the background"></a>
 
-My projects, small games and work with the NSU ACM Student Chapter, all in one place. **[Visit atikurnsu.github.io](https://atikurnsu.github.io)**
+My projects, small games and work with the NSU ACM Student Chapter, all in one place. **[Visit atikur-shafi.vercel.app](https://atikur-shafi.vercel.app)**
 
 ## UniLens
 
