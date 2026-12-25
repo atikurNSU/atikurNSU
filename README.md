@@ -44,7 +44,7 @@ JavaScript, Three.js, MediaPipe
 
 Research on spotting risky activity in financial audit logs. Each user session gets a score from 0 to 100, with the reasons in plain English.
 
-**[Read the paper](https://github.com/atikurNSU/financial-audit-risk-scoring/blob/main/paper/Risk_Scoring_Paper_FINAL_IEEE.pdf)** (I am a co-author) · [See the code](https://github.com/atikurNSU/financial-audit-risk-scoring)
+**[Live demo](https://audit-risk-scoring.streamlit.app/)** · **[Read the paper](https://github.com/atikurNSU/financial-audit-risk-scoring/blob/main/paper/Risk_Scoring_Paper_FINAL_IEEE.pdf)** (I am a co-author) · [See the code](https://github.com/atikurNSU/financial-audit-risk-scoring)
 
 Python, scikit-learn, SHAP, Streamlit
 
@@ -56,6 +56,7 @@ Python, scikit-learn, SHAP, Streamlit
 <a href="https://github.com/atikurNSU/online-exam-proctoring-system"><img src="assets/proctoring.webp" alt="A quiz page with a timer and two multiple-choice questions"></a>
 <h3><a href="https://github.com/atikurNSU/online-exam-proctoring-system">Online Exam Proctoring System</a></h3>
 Online quizzes that check the student's face, and stop if someone else sits down or the student switches tabs.
+<br><br><b><a href="https://online-exam-proctoring-system-tau.vercel.app">Live demo</a></b> · <a href="https://github.com/atikurNSU/online-exam-proctoring-system">See the code</a>
 <br><br><sub>React, Express, MongoDB, face-api.js</sub>
 </td>
 <td width="50%" valign="top">
