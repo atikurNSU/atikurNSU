@@ -20,7 +20,7 @@ A 3D game about a whole university life, on a campus modelled after North South 
 </tr>
 </table>
 
-TypeScript, Three.js. No model or texture files: the campus, people and sounds are made by code.
+TypeScript, Three.js. No model or texture files: the campus, people and sound effects are made by code.
 
 <sub>Unofficial fan-made game, not affiliated with or endorsed by North South University.</sub>
 
