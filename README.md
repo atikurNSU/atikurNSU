@@ -1,3 +1,31 @@
+<a href="https://atikur-shafi.vercel.app/nsu-life/"><img src="assets/nsu-life.webp" width="100%" alt="NSU LIFE, a 3D game: clips of the campus gate, an ID card on the reader, the painted plaza, a classroom, cricket, Pohela Boishakh and graduation caps in the air"></a>
+
+<p align="center">
+<a href="https://atikur-shafi.vercel.app/nsu-life/"><img src="assets/btn-nsu-life.svg" height="44" alt="Play NSU LIFE"></a>
+<a href="https://atikur-shafi.vercel.app/nsu-life/trailer.html"><img src="assets/btn-trailer.svg" height="44" alt="Watch the trailer"></a>
+</p>
+
+# NSU LIFE
+
+A 3D game about a whole university life, on a campus modelled after North South University. You tap your ID at the gate on the first morning and throw your cap four years later. In between there are 58 story missions, 25 clubs, 12 degrees, exams, part-time jobs, rain and four sports. It runs in the browser on a computer, with nothing to install.
+
+<table>
+<tr>
+<td width="50%"><a href="https://atikur-shafi.vercel.app/nsu-life/"><img src="assets/nsu-life-gate.webp" alt="The screen above the gate shows the student's photo, name and entry time"></a></td>
+<td width="50%"><a href="https://atikur-shafi.vercel.app/nsu-life/"><img src="assets/nsu-life-class.webp" alt="The student raises a hand in a full classroom"></a></td>
+</tr>
+<tr>
+<td><a href="https://atikur-shafi.vercel.app/nsu-life/"><img src="assets/nsu-life-cricket.webp" alt="The student bats on the cricket ground with the score at the top"></a></td>
+<td><a href="https://atikur-shafi.vercel.app/nsu-life/"><img src="assets/nsu-life-stage.webp" alt="The student plays guitar on stage while a rhythm game runs beside them"></a></td>
+</tr>
+</table>
+
+TypeScript, Three.js. No model or texture files: the campus, people and sounds are made by code.
+
+<sub>Unofficial fan-made game, not affiliated with or endorsed by North South University.</sub>
+
+---
+
 <img src="assets/banner.svg" width="100%" alt="Md. Atikur Rahman Shafi on the big screen of a floodlit cricket stadium">
 
 <p align="center">
